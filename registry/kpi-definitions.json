@@ -1,0 +1,16 @@
+{
+  "kpis": [
+    {
+      "id": "lead_to_client_rate",
+      "name": "Lead → Client Conversion Rate",
+      "formula": "clients / leads",
+      "module_scope": ["marketing-automation", "client-delivery"]
+    },
+    {
+      "id": "automation_success_rate",
+      "name": "Automation Success Rate",
+      "formula": "successful_runs / total_runs",
+      "module_scope": ["marketing-automation", "data-intelligence"]
+    }
+  ]
+}

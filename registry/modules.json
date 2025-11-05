@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "name": "Audio Jones — System Modules Registry",
+    "version": "1.0.0",
+    "owner": "AJ DIGITAL LLC"
+  },
+  "modules": [
+    {
+      "id": "client-delivery",
+      "name": "Client Delivery Module",
+      "requires_contract": true,
+      "status": "active"
+    },
+    {
+      "id": "marketing-automation",
+      "name": "Marketing Automation Module",
+      "status": "active"
+    },
+    {
+      "id": "data-intelligence",
+      "name": "Data Intelligence Module",
+      "status": "active"
+    },
+    {
+      "id": "ai-optimization",
+      "name": "AI Optimization Module",
+      "status": "active"
+    },
+    {
+      "id": "funnel-governance",
+      "name": "Funnel / Governance Module",
+      "status": "active"
+    }
+  ]
+}

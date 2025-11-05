@@ -1,0 +1,11 @@
+version: 1
+project:
+  name: audiojones-system-modules
+  root: .
+specs:
+  paths:
+    - .specify/specs
+  includes:
+    - "**/*.md"
+outputs:
+  dir: .specify/.out

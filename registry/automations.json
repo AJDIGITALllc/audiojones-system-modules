@@ -1,0 +1,16 @@
+{
+  "automations": [
+    {
+      "id": "onboarding-intake",
+      "trigger": "webhook:/api/onboarding",
+      "runs": "n8n:client-onboard.json",
+      "writes_to": "data-intelligence.contacts"
+    },
+    {
+      "id": "offer-purchased",
+      "trigger": "whop:product.purchase",
+      "runs": "n8n:assign-delivery.json",
+      "writes_to": "data-intelligence.revenue"
+    }
+  ]
+}
